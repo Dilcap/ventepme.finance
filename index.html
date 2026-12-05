@@ -257,10 +257,9 @@
       .stories h2 { color: var(--white); }
       .stories .kicker { color: var(--yellow); }
       .stories .section-head p { color: #c9d3ea; }
-      .story-list { list-style: none; margin: 0 0 36px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; counter-reset: ep; }
-      .story-list li { counter-increment: ep; border-top: 1px solid rgba(255, 255, 255, 0.14); }
-      .story-list a { display: flex; gap: 16px; align-items: baseline; padding: 14px 0; color: var(--white); text-decoration: none; font-family: var(--title); font-weight: 600; line-height: 1.35; }
-      .story-list a::before { content: counter(ep, decimal-leading-zero); flex: none; font-weight: 800; color: var(--yellow); }
+      .story-list { list-style: none; margin: 0 0 36px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
+      .story-list li { border-top: 1px solid rgba(255, 255, 255, 0.14); }
+      .story-list a { display: block; padding: 14px 0; color: var(--white); text-decoration: none; font-family: var(--title); font-weight: 600; line-height: 1.35; }
       .story-list a:hover { color: var(--yellow); }
 
       /* Engagements */
