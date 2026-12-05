@@ -260,8 +260,10 @@
       .stories .section-head p { color: #c9d3ea; }
       .story-list { list-style: none; margin: 0 0 36px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; }
       .story-list li { border-top: 1px solid rgba(255, 255, 255, 0.14); }
-      .story-list a { display: block; padding: 14px 0; color: var(--white); text-decoration: none; font-family: var(--title); font-weight: 600; line-height: 1.35; }
+      .story-list a { display: flex; align-items: center; gap: 18px; padding: 14px 0; color: var(--white); text-decoration: none; font-family: var(--title); font-weight: 600; line-height: 1.35; }
       .story-list a:hover { color: var(--yellow); }
+      .story-list img { flex: none; width: 128px; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #fff; transition: opacity 0.15s; }
+      .story-list a:hover img { opacity: 0.85; }
 
       /* Engagements */
       .pledges { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
@@ -598,16 +600,16 @@
             </p>
           </div>
           <ol class="story-list">
-            <li><a href="/histoires/01-les-vieux-sont-ils-encore-bons-a-vendre.html">Les vieux sont-ils encore bons à vendre&nbsp;?</a></li>
-            <li><a href="/histoires/02-ils-ne-voulaient-pas-vendre-a-une-femme.html">Ils ne voulaient surtout pas vendre à une femme</a></li>
-            <li><a href="/histoires/03-je-cherchais-un-fils.html">Je cherchais un fils, je n’ai jamais trouvé</a></li>
-            <li><a href="/histoires/04-je-voulais-vendre-a-mon-voisin.html">Je voulais vendre à mon voisin</a></li>
-            <li><a href="/histoires/05-je-ne-veux-pas-vendre-a-un-fonds.html">Je ne veux surtout pas vendre à un fonds</a></li>
-            <li><a href="/histoires/06-les-allemands-vont-nous-manger-tout-crus.html">Les Allemands vont nous manger tout crus</a></li>
-            <li><a href="/histoires/07-les-banquiers-et-les-auditeurs-ne-servent-a-rien.html">Les banquiers et les auditeurs ne servent à rien</a></li>
-            <li><a href="/histoires/08-je-n-avais-pas-prevu-le-lendemain.html">J’ai vendu mon entreprise, mais je n’avais pas prévu le lendemain</a></li>
-            <li><a href="/histoires/09-j-ai-refuse-trois-millions-pour-un-bureau.html">J’ai refusé trois millions pour une histoire de bureau</a></li>
-            <li><a href="/histoires/10-le-jeune-loup-et-le-vieux-renard.html">Le jeune loup et le vieux renard</a></li>
+            <li><a href="/histoires/01-les-vieux-sont-ils-encore-bons-a-vendre.html"><img src="/assets/histoires/01-les-vieux-sont-ils-encore-bons-a-vendre-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Les vieux sont-ils encore bons à vendre&nbsp;?</a></li>
+            <li><a href="/histoires/02-ils-ne-voulaient-pas-vendre-a-une-femme.html"><img src="/assets/histoires/02-ils-ne-voulaient-pas-vendre-a-une-femme-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Ils ne voulaient surtout pas vendre à une femme</a></li>
+            <li><a href="/histoires/03-je-cherchais-un-fils.html"><img src="/assets/histoires/03-je-cherchais-un-fils-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Je cherchais un fils, je n’ai jamais trouvé</a></li>
+            <li><a href="/histoires/04-je-voulais-vendre-a-mon-voisin.html"><img src="/assets/histoires/04-je-voulais-vendre-a-mon-voisin-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Je voulais vendre à mon voisin</a></li>
+            <li><a href="/histoires/05-je-ne-veux-pas-vendre-a-un-fonds.html"><img src="/assets/histoires/05-je-ne-veux-pas-vendre-a-un-fonds-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Je ne veux surtout pas vendre à un fonds</a></li>
+            <li><a href="/histoires/06-les-allemands-vont-nous-manger-tout-crus.html"><img src="/assets/histoires/06-les-allemands-vont-nous-manger-tout-crus-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Les Allemands vont nous manger tout crus</a></li>
+            <li><a href="/histoires/07-les-banquiers-et-les-auditeurs-ne-servent-a-rien.html"><img src="/assets/histoires/07-les-banquiers-et-les-auditeurs-ne-servent-a-rien-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Les banquiers et les auditeurs ne servent à rien</a></li>
+            <li><a href="/histoires/08-je-n-avais-pas-prevu-le-lendemain.html"><img src="/assets/histoires/08-je-n-avais-pas-prevu-le-lendemain-vignette.jpg" alt="" width="720" height="402" loading="lazy" />J’ai vendu mon entreprise, mais je n’avais pas prévu le lendemain</a></li>
+            <li><a href="/histoires/09-j-ai-refuse-trois-millions-pour-un-bureau.html"><img src="/assets/histoires/09-j-ai-refuse-trois-millions-pour-un-bureau-vignette.jpg" alt="" width="720" height="402" loading="lazy" />J’ai refusé trois millions pour une histoire de bureau</a></li>
+            <li><a href="/histoires/10-le-jeune-loup-et-le-vieux-renard.html"><img src="/assets/histoires/10-le-jeune-loup-et-le-vieux-renard-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Le jeune loup et le vieux renard</a></li>
           </ol>
           <a class="btn" href="/histoires/">Découvrir la série</a>
         </div>
