@@ -346,6 +346,9 @@
         .intro-grid, .why-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
         .steps, .stakes, .story-list { grid-template-columns: 1fr; }
         .trust ul, .pledges { grid-template-columns: 1fr 1fr; }
+        /* Bandeau de confiance sur 2 colonnes : filet vertical seulement entre les colonnes */
+        .trust ul { row-gap: 22px; }
+        .trust li:nth-child(odd) { padding-left: 0; border-left: 0; }
         .rf-card { grid-template-columns: 1fr; }
         .hex-deco { display: none; }
       }
@@ -357,6 +360,10 @@
         .bar { height: 64px; }
         .brand span, .bar .btn { display: none; }
         .trust ul, .pledges, .row { grid-template-columns: 1fr; }
+        /* Bandeau de confiance empilé : filets horizontaux entre les éléments */
+        .trust ul { row-gap: 0; padding: 22px 0; }
+        .trust li { padding: 14px 0; border-left: 0 !important; }
+        .trust li + li { border-top: 1px solid rgba(255, 255, 255, 0.16); }
         .role { grid-template-columns: 1fr; gap: 6px; }
         form { padding: 26px 20px; }
         .contact { clip-path: polygon(0 24px, 100% 0, 100% 100%, 0 100%); padding-top: 80px; }
