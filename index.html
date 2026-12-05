@@ -176,7 +176,9 @@
       .intro .lead { font-size: 1.15rem; margin: 0; }
       /* Surligneur jaune sur les phrases clés */
       .intro .lead strong, .preamble strong { background: linear-gradient(transparent 58%, rgba(245, 184, 0, 0.42) 58%, rgba(245, 184, 0, 0.42) 92%, transparent 92%); padding: 0 2px; }
-      .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+      /* Les deux boutons, empilés, prennent la largeur du plus long. */
+      .hero-actions { display: grid; grid-template-columns: max-content; gap: 12px; }
+      .hero-actions .btn { text-align: center; }
       .hero-note { margin: 14px 0 0; font-size: 0.88rem; color: var(--muted); }
 
       /* Bandeau de confiance */
@@ -325,8 +327,9 @@
       .hp { position: absolute; left: -9999px; }
 
       /* Bloc repertoire.finance */
-      .rf { padding: 76px 0; }
-      .rf-card { display: grid; grid-template-columns: auto 1fr auto; gap: 36px; align-items: center; padding: 40px 44px; background: var(--yellow-soft); }
+      /* Bandeau partenaire : fond crème du logo repertoire.finance sur toute la largeur */
+      .rf { padding: 64px 0; background: #f4f0e7; }
+      .rf-card { display: grid; grid-template-columns: auto 1fr auto; gap: 36px; align-items: center; padding: 0; }
       .rf-card img { width: 92px; border-radius: 18px; }
       .rf-card h2 { font-size: clamp(1.2rem, 2.2vw, 1.55rem); }
       .rf-card p { margin: 12px 0 0; }
@@ -343,7 +346,7 @@
         .intro-grid, .why-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
         .steps, .stakes, .story-list { grid-template-columns: 1fr; }
         .trust ul, .pledges { grid-template-columns: 1fr 1fr; }
-        .rf-card { grid-template-columns: 1fr; padding: 32px 28px; }
+        .rf-card { grid-template-columns: 1fr; }
         .hex-deco { display: none; }
       }
       @media (max-width: 600px) {
@@ -553,6 +556,29 @@
         </div>
       </section>
 
+      <!-- repertoire.finance -->
+      <section class="rf" aria-labelledby="rf-titre">
+        <div class="wrap">
+          <div class="rf-card">
+            <img src="assets/logo-repertoire-finance.png" alt="Logo repertoire.finance" width="92" height="92" />
+            <div>
+              <span class="kicker">Partenaire</span>
+              <h2 id="rf-titre">Visitez repertoire.finance, le meilleur endroit pour trouver le bon partenaire</h2>
+              <p>
+                L’annuaire indépendant des boutiques M&amp;A, banques d’affaires et conseils en cession en France. Pour
+                comprendre qui intervient sur quel secteur et quelle taille d’opération, et choisir en connaissance de cause.
+              </p>
+              <ul class="rf-points">
+                <li>Accès gratuit</li>
+                <li>Plusieurs milliers de professionnels recensés</li>
+                <li>Aucun conseil ne paie pour y figurer</li>
+              </ul>
+            </div>
+            <a class="btn" href="https://repertoire.finance" target="_blank" rel="noopener">Visiter repertoire.finance</a>
+          </div>
+        </div>
+      </section>
+
       <!-- Histoires -->
       <section class="stories" id="histoires" aria-labelledby="histoires-titre">
         <div class="wrap">
@@ -681,28 +707,6 @@
         </div>
       </section>
 
-      <!-- repertoire.finance -->
-      <section class="rf" aria-labelledby="rf-titre">
-        <div class="wrap">
-          <div class="rf-card">
-            <img src="assets/logo-repertoire-finance.png" alt="Logo repertoire.finance" width="92" height="92" />
-            <div>
-              <span class="kicker">Partenaire</span>
-              <h2 id="rf-titre">Visitez repertoire.finance, le meilleur endroit pour trouver le bon partenaire</h2>
-              <p>
-                L’annuaire indépendant des boutiques M&amp;A, banques d’affaires et conseils en cession en France. Pour
-                comprendre qui intervient sur quel secteur et quelle taille d’opération, et choisir en connaissance de cause.
-              </p>
-              <ul class="rf-points">
-                <li>Accès gratuit</li>
-                <li>Plusieurs milliers de professionnels recensés</li>
-                <li>Aucun conseil ne paie pour y figurer</li>
-              </ul>
-            </div>
-            <a class="btn" href="https://repertoire.finance" target="_blank" rel="noopener">Visiter repertoire.finance</a>
-          </div>
-        </div>
-      </section>
     </main>
 
     <footer>
