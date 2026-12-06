@@ -61,8 +61,8 @@
         --muted: #6a7490;
         --yellow: #f5b800;
         --yellow-soft: #fff6d9;
-        --teal: #0f7f86;
-        --teal-soft: #e6f3f3;
+        --accent: #0e2654;
+        --accent-soft: #f4f0e7;
         --line: #e2e6ee;
         --paper: #f5f7fb;
         --white: #ffffff;
@@ -84,7 +84,7 @@
         -webkit-font-smoothing: antialiased;
       }
       img { max-width: 100%; height: auto; display: block; }
-      a { color: var(--teal); }
+      a { color: var(--accent); text-decoration-color: var(--yellow); text-decoration-thickness: 2px; text-underline-offset: 3px; }
       strong { color: var(--ink); font-weight: 700; }
       .wrap { width: min(var(--wrap), calc(100% - 40px)); margin: 0 auto; }
 
@@ -103,12 +103,12 @@
         font-weight: 700;
         letter-spacing: 0.16em;
         text-transform: uppercase;
-        color: var(--teal);
+        color: var(--accent);
         margin-bottom: 14px;
       }
       /* Les deux flèches du logo : le relais qui passe d'une main à l'autre. */
       .kicker::before { content: ""; width: 24px; height: 17px; flex: none; background: var(--yellow); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 18' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8c3.5-4.5 11-5.5 17-2.5'/%3E%3Cpath d='M16.5 2.4l3.8 3-4.2 2'/%3E%3Cpath d='M23 10c-3.5 4.5-11 5.5-17 2.5'/%3E%3Cpath d='M9.5 15.6l-3.8-3 4.2-2'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 18' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 8c3.5-4.5 11-5.5 17-2.5'/%3E%3Cpath d='M16.5 2.4l3.8 3-4.2 2'/%3E%3Cpath d='M23 10c-3.5 4.5-11 5.5-17 2.5'/%3E%3Cpath d='M9.5 15.6l-3.8-3 4.2-2'/%3E%3C/svg%3E") center / contain no-repeat; }
-      .kicker { color: var(--teal); }
+      .kicker { color: var(--accent); }
 
       /* En-tête */
       header {
@@ -200,7 +200,7 @@
       .preamble p { font-size: 1.06rem; }
       .stakes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 44px; }
       .stakes > div { padding: 30px 28px; background: var(--paper); }
-      .stakes .ico { width: 46px; height: 46px; margin-bottom: 16px; color: var(--teal); }
+      .stakes .ico { width: 46px; height: 46px; margin-bottom: 16px; color: var(--accent); }
       .stakes .ico .sun { color: var(--yellow); }
       .stakes h3 { margin-bottom: 10px; text-transform: uppercase; font-size: 0.95rem; letter-spacing: 0.1em; }
       .stakes p { margin: 0; font-size: 0.97rem; }
@@ -225,7 +225,7 @@
       .step h3 { margin-bottom: 12px; }
       .step p { font-size: 0.97rem; margin: 0; }
       .places { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-      .places span { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--teal); background: var(--teal-soft); padding: 5px 10px; }
+      .places span { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); background: var(--accent-soft); padding: 5px 10px; }
 
       /* Pourquoi un conseil */
       .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
@@ -250,7 +250,7 @@
       .role p { margin: 0; font-size: 0.95rem; }
       .qualities { list-style: none; padding: 0; margin: 22px 0 0; }
       .qualities li { position: relative; padding: 0 0 14px 32px; }
-      .qualities li::before { content: ""; position: absolute; left: 0; top: 7px; width: 14px; height: 16px; background: var(--teal); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+      .qualities li::before { content: ""; position: absolute; left: 0; top: 7px; width: 14px; height: 16px; background: var(--accent); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
 
       /* Histoires d'un vendeur d'entreprises */
       .stories { background: var(--navy); color: #c9d3ea; }
@@ -318,13 +318,13 @@
         border: 1px solid #c8cfdc;
         border-radius: 0;
       }
-      input:focus, select:focus, textarea:focus { outline: 2px solid rgba(15, 127, 134, 0.3); border-color: var(--teal); }
+      input:focus, select:focus, textarea:focus { outline: 2px solid rgba(14, 38, 84, 0.3); border-color: var(--accent); }
       textarea { min-height: 96px; resize: vertical; }
       .consent { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; font-size: 0.84rem; color: var(--ink-soft); }
       .consent input { width: auto; margin-top: 4px; }
       form .btn { width: 100%; padding: 16px; font-size: 0.88rem; }
       .form-foot { margin: 14px 0 0; font-size: 0.8rem; color: var(--muted); text-align: center; }
-      .form-ok { display: none; margin-top: 16px; padding: 14px 16px; background: var(--teal-soft); color: var(--teal); font-size: 0.9rem; }
+      .form-ok { display: none; margin-top: 16px; padding: 14px 16px; background: var(--accent-soft); color: var(--accent); font-size: 0.9rem; }
       .form-ok.show { display: block; }
       .hp { position: absolute; left: -9999px; }
 
@@ -336,9 +336,9 @@
       .rf-card h2 { font-size: clamp(1.2rem, 2.2vw, 1.55rem); }
       .rf-card p { margin: 12px 0 0; }
       .rf-card .btn { background: var(--navy); border-color: var(--navy); color: var(--white); }
-      .rf-card .btn:hover { background: var(--teal); border-color: var(--teal); }
+      .rf-card .btn:hover { background: #18346b; border-color: #18346b; }
       .rf-points { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; padding: 0; list-style: none; font-size: 0.9rem; }
-      .rf-points li::before { content: "✓ "; color: var(--teal); font-weight: 700; }
+      .rf-points li::before { content: "✓ "; color: var(--accent); font-weight: 700; }
 
       footer { background: var(--paper); border-top: 1px solid var(--line); padding: 28px 0 36px; font-size: 0.8rem; color: var(--muted); }
       footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }

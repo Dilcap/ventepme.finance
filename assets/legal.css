@@ -4,7 +4,7 @@
   --ink-soft: #3b4660;
   --muted: #6a7490;
   --yellow: #f5b800;
-  --teal: #0f7f86;
+  --accent: #0e2654;
   --line: #e2e6ee;
   --paper: #f5f7fb;
   --title: "Raleway", "Segoe UI", Helvetica, Arial, sans-serif;
@@ -12,7 +12,7 @@
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: #fff; color: var(--ink-soft); font-family: var(--sans); font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
-a { color: var(--teal); }
+a { color: var(--accent); text-decoration-color: var(--yellow); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 strong { color: var(--navy); }
 .wrap { width: min(820px, calc(100% - 40px)); margin: 0 auto; }
 
