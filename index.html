@@ -40,6 +40,60 @@
             "areaServed": { "@type": "Country", "name": "France" },
             "knowsAbout": ["Cession de PME", "Transmission d’entreprise", "Fusions-acquisitions", "Choix d’un conseil en cession"],
             "sameAs": ["https://repertoire.finance"]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://www.ventepme.finance/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Quand faut-il commencer à préparer la cession de son entreprise ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Idéalement plusieurs années à l’avance. Ce délai permet de mettre l’entreprise en ordre, de connaître sa valeur, de réfléchir au bon calendrier et de choisir les bonnes personnes pour vous accompagner. Les dossiers les mieux préparés sont ceux qui obtiennent les meilleures conditions, de prix comme de continuité."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Quel est le rôle d’un conseil en cession ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Le conseil en cession valorise l’entreprise, trouve et met en concurrence les acquéreurs, mène la négociation et orchestre l’opération jusqu’à la signature. L’expert-comptable fiabilise les comptes et éclaire les conséquences fiscales ; l’avocat rédige et sécurise les actes. Pour bien le choisir, lisez notre guide : comment choisir son conseil en cession."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "ventepme.finance est-il un conseil en cession ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Non. Nous intervenons en amont : un diagnostic avec un ancien dirigeant, la présentation de trois ou quatre spécialistes de la cession choisis pour votre profil, puis l’aide au choix de celui qui vous accompagnera. Nous n’intervenons pas dans le mandat que vous signerez avec lui."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Les conseils que vous présentez vous rémunèrent-ils ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Non. Aucun conseil ne paie pour être présenté, et nous ne touchons ni commission ni apport d’affaires de leur part. C’est la condition de notre indépendance."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Le premier échange est-il payant ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Non. Le premier échange est gratuit, confidentiel et sans engagement, que la cession soit envisagée dans six mois ou dans cinq ans."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Mes informations restent-elles confidentielles ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Oui. Aucune information n’est transmise à un conseil sans votre accord préalable et la signature d’un engagement de confidentialité."
+                }
+              }
+            ]
           }
         ]
       }
@@ -153,7 +207,7 @@
         align-items: flex-end;
         background:
           linear-gradient(180deg, rgba(14, 38, 84, 0.05) 30%, rgba(14, 38, 84, 0.45) 100%),
-          url("assets/usine-region-jura.jpg") center 60% / cover no-repeat;
+          url("assets/usine-region-jura.webp") center 60% / cover no-repeat;
         overflow: hidden;
       }
       .hero-grid { position: relative; z-index: 1; }
@@ -339,6 +393,16 @@
       .rf-card .btn:hover { background: #18346b; border-color: #18346b; }
       .rf-points { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 14px; padding: 0; list-style: none; font-size: 0.9rem; }
       .rf-points li::before { content: "✓ "; color: var(--accent); font-weight: 700; }
+
+      /* Questions fréquentes */
+      .faq h2 { margin-bottom: 28px; }
+      .faq details { border-top: 1px solid var(--line); }
+      .faq details:last-of-type { border-bottom: 1px solid var(--line); }
+      .faq summary { position: relative; padding: 20px 40px 20px 0; cursor: pointer; list-style: none; font-family: var(--title); font-weight: 700; font-size: 1.05rem; color: var(--ink); }
+      .faq summary::-webkit-details-marker { display: none; }
+      .faq summary::after { content: "+"; position: absolute; right: 6px; top: 14px; font-size: 1.6rem; font-weight: 400; color: var(--accent); }
+      .faq details[open] summary::after { content: "–"; }
+      .faq details p { margin: 0 0 22px; }
 
       footer { background: var(--paper); border-top: 1px solid var(--line); padding: 28px 0 36px; font-size: 0.8rem; color: var(--muted); }
       footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
@@ -561,6 +625,9 @@
               Une répartition claire des rôles évite la confusion et les surcoûts. Elle permet à chacun de donner le
               meilleur de son expertise, au service de votre projet.
             </p>
+            <p style="font-size: 0.97rem">
+              <a href="/guide/choisir-son-conseil-en-cession.html">Comment choisir son conseil en cession&nbsp;: les dix questions à poser</a> →
+            </p>
           </div>
         </div>
       </section>
@@ -600,16 +667,16 @@
             </p>
           </div>
           <ol class="story-list">
-            <li><a href="/histoires/01-les-vieux-sont-ils-encore-bons-a-vendre.html"><img src="/assets/histoires/01-les-vieux-sont-ils-encore-bons-a-vendre-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Les vieux sont-ils encore bons à vendre&nbsp;?</a></li>
-            <li><a href="/histoires/02-ils-ne-voulaient-pas-vendre-a-une-femme.html"><img src="/assets/histoires/02-ils-ne-voulaient-pas-vendre-a-une-femme-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Ils ne voulaient surtout pas vendre à une femme</a></li>
-            <li><a href="/histoires/03-je-cherchais-un-fils.html"><img src="/assets/histoires/03-je-cherchais-un-fils-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Je cherchais un fils, je n’ai jamais trouvé</a></li>
-            <li><a href="/histoires/04-je-voulais-vendre-a-mon-voisin.html"><img src="/assets/histoires/04-je-voulais-vendre-a-mon-voisin-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Je voulais vendre à mon voisin</a></li>
-            <li><a href="/histoires/05-je-ne-veux-pas-vendre-a-un-fonds.html"><img src="/assets/histoires/05-je-ne-veux-pas-vendre-a-un-fonds-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Je ne veux surtout pas vendre à un fonds</a></li>
-            <li><a href="/histoires/06-les-allemands-vont-nous-manger-tout-crus.html"><img src="/assets/histoires/06-les-allemands-vont-nous-manger-tout-crus-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Les Allemands vont nous manger tout crus</a></li>
-            <li><a href="/histoires/07-les-banquiers-et-les-auditeurs-ne-servent-a-rien.html"><img src="/assets/histoires/07-les-banquiers-et-les-auditeurs-ne-servent-a-rien-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Les banquiers et les auditeurs ne servent à rien</a></li>
-            <li><a href="/histoires/08-je-n-avais-pas-prevu-le-lendemain.html"><img src="/assets/histoires/08-je-n-avais-pas-prevu-le-lendemain-vignette.jpg" alt="" width="720" height="402" loading="lazy" />J’ai vendu mon entreprise, mais je n’avais pas prévu le lendemain</a></li>
-            <li><a href="/histoires/09-j-ai-refuse-trois-millions-pour-un-bureau.html"><img src="/assets/histoires/09-j-ai-refuse-trois-millions-pour-un-bureau-vignette.jpg" alt="" width="720" height="402" loading="lazy" />J’ai refusé trois millions pour une histoire de bureau</a></li>
-            <li><a href="/histoires/10-le-jeune-loup-et-le-vieux-renard.html"><img src="/assets/histoires/10-le-jeune-loup-et-le-vieux-renard-vignette.jpg" alt="" width="720" height="402" loading="lazy" />Le jeune loup et le vieux renard</a></li>
+            <li><a href="/histoires/01-les-vieux-sont-ils-encore-bons-a-vendre.html"><img src="/assets/histoires/01-les-vieux-sont-ils-encore-bons-a-vendre-vignette.webp" alt="" width="720" height="402" loading="lazy" />Les vieux sont-ils encore bons à vendre&nbsp;?</a></li>
+            <li><a href="/histoires/02-ils-ne-voulaient-pas-vendre-a-une-femme.html"><img src="/assets/histoires/02-ils-ne-voulaient-pas-vendre-a-une-femme-vignette.webp" alt="" width="720" height="402" loading="lazy" />Ils ne voulaient surtout pas vendre à une femme</a></li>
+            <li><a href="/histoires/03-je-cherchais-un-fils.html"><img src="/assets/histoires/03-je-cherchais-un-fils-vignette.webp" alt="" width="720" height="402" loading="lazy" />Je cherchais un fils, je n’ai jamais trouvé</a></li>
+            <li><a href="/histoires/04-je-voulais-vendre-a-mon-voisin.html"><img src="/assets/histoires/04-je-voulais-vendre-a-mon-voisin-vignette.webp" alt="" width="720" height="402" loading="lazy" />Je voulais vendre à mon voisin</a></li>
+            <li><a href="/histoires/05-je-ne-veux-pas-vendre-a-un-fonds.html"><img src="/assets/histoires/05-je-ne-veux-pas-vendre-a-un-fonds-vignette.webp" alt="" width="720" height="402" loading="lazy" />Je ne veux surtout pas vendre à un fonds</a></li>
+            <li><a href="/histoires/06-les-allemands-vont-nous-manger-tout-crus.html"><img src="/assets/histoires/06-les-allemands-vont-nous-manger-tout-crus-vignette.webp" alt="" width="720" height="402" loading="lazy" />Les Allemands vont nous manger tout crus</a></li>
+            <li><a href="/histoires/07-les-banquiers-et-les-auditeurs-ne-servent-a-rien.html"><img src="/assets/histoires/07-les-banquiers-et-les-auditeurs-ne-servent-a-rien-vignette.webp" alt="" width="720" height="402" loading="lazy" />Les banquiers et les auditeurs ne servent à rien</a></li>
+            <li><a href="/histoires/08-je-n-avais-pas-prevu-le-lendemain.html"><img src="/assets/histoires/08-je-n-avais-pas-prevu-le-lendemain-vignette.webp" alt="" width="720" height="402" loading="lazy" />J’ai vendu mon entreprise, mais je n’avais pas prévu le lendemain</a></li>
+            <li><a href="/histoires/09-j-ai-refuse-trois-millions-pour-un-bureau.html"><img src="/assets/histoires/09-j-ai-refuse-trois-millions-pour-un-bureau-vignette.webp" alt="" width="720" height="402" loading="lazy" />J’ai refusé trois millions pour une histoire de bureau</a></li>
+            <li><a href="/histoires/10-le-jeune-loup-et-le-vieux-renard.html"><img src="/assets/histoires/10-le-jeune-loup-et-le-vieux-renard-vignette.webp" alt="" width="720" height="402" loading="lazy" />Le jeune loup et le vieux renard</a></li>
           </ol>
           <a class="btn" href="/histoires/">Découvrir la série</a>
         </div>
@@ -644,6 +711,38 @@
               <p>Nous recommandons, vous choisissez. Vous gardez la maîtrise du rythme et de chaque étape.</p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- Questions fréquentes -->
+      <section class="faq" aria-labelledby="faq-titre">
+        <div class="wrap narrow">
+          <span class="kicker">Questions fréquentes</span>
+          <h2 id="faq-titre">Préparer la cession de son entreprise&nbsp;: vos questions</h2>
+          <details>
+            <summary>Quand faut-il commencer à préparer la cession de son entreprise&nbsp;?</summary>
+            <p>Idéalement plusieurs années à l’avance. Ce délai permet de mettre l’entreprise en ordre, de connaître sa valeur, de réfléchir au bon calendrier et de choisir les bonnes personnes pour vous accompagner. Les dossiers les mieux préparés sont ceux qui obtiennent les meilleures conditions, de prix comme de continuité.</p>
+          </details>
+          <details>
+            <summary>Quel est le rôle d’un conseil en cession&nbsp;?</summary>
+            <p>Le conseil en cession valorise l’entreprise, trouve et met en concurrence les acquéreurs, mène la négociation et orchestre l’opération jusqu’à la signature. L’expert-comptable fiabilise les comptes et éclaire les conséquences fiscales&nbsp;; l’avocat rédige et sécurise les actes. Pour bien le choisir, lisez notre guide&nbsp;: <a href="/guide/choisir-son-conseil-en-cession.html">comment choisir son conseil en cession</a>.</p>
+          </details>
+          <details>
+            <summary>ventepme.finance est-il un conseil en cession&nbsp;?</summary>
+            <p>Non. Nous intervenons en amont&nbsp;: un diagnostic avec un ancien dirigeant, la présentation de trois ou quatre spécialistes de la cession choisis pour votre profil, puis l’aide au choix de celui qui vous accompagnera. Nous n’intervenons pas dans le mandat que vous signerez avec lui.</p>
+          </details>
+          <details>
+            <summary>Les conseils que vous présentez vous rémunèrent-ils&nbsp;?</summary>
+            <p>Non. Aucun conseil ne paie pour être présenté, et nous ne touchons ni commission ni apport d’affaires de leur part. C’est la condition de notre indépendance.</p>
+          </details>
+          <details>
+            <summary>Le premier échange est-il payant&nbsp;?</summary>
+            <p>Non. Le premier échange est gratuit, confidentiel et sans engagement, que la cession soit envisagée dans six mois ou dans cinq ans.</p>
+          </details>
+          <details>
+            <summary>Mes informations restent-elles confidentielles&nbsp;?</summary>
+            <p>Oui. Aucune information n’est transmise à un conseil sans votre accord préalable et la signature d’un engagement de confidentialité.</p>
+          </details>
         </div>
       </section>
 

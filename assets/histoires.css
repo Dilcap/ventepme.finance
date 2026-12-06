@@ -48,6 +48,9 @@ h1 { font-family: var(--title); color: var(--navy); line-height: 1.2; font-size:
 .moral::before { content: "“"; position: absolute; top: -26px; left: 22px; font-family: var(--serif); font-size: 5rem; line-height: 1; color: var(--yellow); }
 .moral-label { font-family: var(--hand); font-weight: 600; font-size: 1.5rem; line-height: 1.1; color: var(--accent); margin: 0 0 6px; }
 .moral p:last-child { margin: 0; font-size: 1.06rem; color: var(--navy); }
+.plus-loin { margin: 0 0 28px; padding: 18px 22px; border: 1px solid var(--line); }
+.plus-loin span { display: block; font-size: 0.74rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+.plus-loin a { font-family: var(--title); font-weight: 700; color: var(--navy); }
 .signature { font-family: var(--serif); font-style: italic; font-size: 0.95rem; color: var(--muted); margin: 0 0 44px; }
 
 .pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; border-top: 1px solid var(--line); padding-top: 28px; }
